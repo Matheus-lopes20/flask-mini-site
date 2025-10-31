@@ -16,4 +16,4 @@ Um site simples feito com Flask — perfeito para postar no GitHub.
 
 ---
 
-Feito com ❤️ por **Matheus Lopes**
+Feito 💻 por **Matheus Lopes**
